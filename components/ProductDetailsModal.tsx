@@ -220,11 +220,14 @@ export const ProductDetailsModal: React.FC<ProductDetailsModalProps> = ({
           </div>
 
           <div className="mt-auto flex gap-4 pt-6 border-t border-gray-100">
-            <button className="flex-1 bg-gray-900 hover:bg-gray-800 text-white py-3 rounded-xl font-semibold transition-colors flex items-center justify-center gap-2" onClick={() => window.open(product.url, "_blank")}>
+            <button
+              className="flex-1 bg-gray-900 hover:bg-gray-800 text-white py-3 rounded-xl font-semibold transition-colors flex items-center justify-center gap-2"
+              onClick={() => window.open(product.url, "_blank")}
+            >
               <ExternalLink className="w-4 h-4" />
               View on Amazon
             </button>
-            <button
+            <button 
               onClick={() => onDelete(product.id)}
               className="px-6 py-3 text-red-600 font-medium hover:bg-red-50 rounded-xl transition-colors"
             >
